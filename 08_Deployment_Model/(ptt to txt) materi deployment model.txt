@@ -1,0 +1,535 @@
+--- Page 1 ---
+Deployment
+
+Model
+
+Lutfi Hakim, S.Pd., M.T.
+
+Khoirul Umam, S.Pd., M.Kom.
+
+D4 - TEKNOLOGI REKAYASA PERANGKAT LUNAK
+
+POLITEKNIK NEGERI BANYUWANGI
+
+--- Page 2 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Konsep Dasar Deployment Model
+
+• Model Sistem Pendukung Keputusan yang telah dibuat dan dievaluasi, masih
+
+dalam bentuk model yang belum layak digunakan di sisi end-user
+
+• Ketika sebuah model SPK telah selesai dikembangkan, model tersebut perlu
+
+diintegrasikan ke aplikasi nyata agar bisa digunakan oleh pengguna non-
+
+teknis
+
+• Oleh karena itu, agar model yang telah dibuat dapat digunakan oleh end-
+
+user, maka model tersebut perlu diimplementasikan (deployment)
+
+--- Page 3 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Deployment Model
+
+• Deployment Model: proses menerapkan model SPK atau data science atau
+
+analisis data yang telah dikembangkan dan diuji / divalidasi dalam lingkungan
+
+produksi, sehingga dapat digunakan dalam skala penuh untuk menyelesaikan
+
+masalah nyata
+
+• Model deployment mengacu pada langkah terakhir dalam siklus hidup
+
+proyek data science atau SPK di mana model yang telah dikembangkan
+
+• Model yang dideploy dapat berupa algoritma prediksi, klasifikasi, clustering,
+
+atau rekomendasi yang dirancang berdasarkan pola data yang ditemukan
+
+selama analisi
+
+--- Page 4 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Tujuan Deployment
+
+• Model dapat diakses oleh aplikasi web atau mobile
+
+• Pengguna dapat melakukan input data dan memperoleh prediksi atau
+
+rekomendasi
+
+• Sistem bisa dipakai untuk pengambilan Keputusan (decision support)
+
+--- Page 5 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Deployment Model
+
+Deployment model merupakan fase penting, oleh karena itu hal-hal berikut
+
+dapat direalisasikan:
+
+Pemanfaatan hasil analisis: setelah model berhasil dilatih dan divalidasi, memastikan hasil tersebut dapat digunakan
+
+secara praktis
+
+Peningkatan Keputusan bisnis: karena organisasi dapat membuat Keputusan berbasis data (data-driven decision-making)
+
+Otomasi proses: sehingga memungkinkan proses seperti prediksi tren, deteksi anomaly atau rekomendasi produk
+
+dilakukan secara otomatis
+
+Efisiensi Operasional: karena dapat menggantikan pekerjaan manual, mengurangi waktu dan operasional
+
+Real-Time Insights: karena mendukung analisis data secara langsung, membantu respons cepat terhadap perubahan
+
+kondisi
+
+--- Page 6 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Deployment Model dapat dilakukan, setelah:
+
+Validasi Model
+• Deployment dilakukan setelah model berhasil
+
+melewati pengujian performa pada data validasi
+
+Ketika Sistem
+
+Produksi siap
+
+• Infrastruktur sistem harus siap mendukung model
+
+termasuk server, pipeline data, dan API
+
+--- Page 7 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Tahapan Umum yang dilakukan dalam Deploy Model
+
+Persiapan Model
+
+•Model yang dilatih, diekspor ke format
+
+kompatibel, seperti pkl, PMML, ONNX
+
+atau TensorFlow SavedModel
+
+•Memastikan model telah diuji dengan
+
+dataset produksi untuk memeriksa
+
+robustness
+
+Infrastruktur Deployment
+
+•Memilih platform deployment, seperti
+
+Docker atau Kubernetes, atau lainnya
+
+•Menyediakan sumber daya komputasi
+
+yang memadai untuk performa model
+
+Integrasi
+
+•Model diintegrasikan ke dalam aplikasi
+
+melalui API atau microservices
+
+•Sistem pipeline data dirancang untuk
+
+menyediakan input real-time atau
+
+batch
+
+Monitoring & Evaluasi
+
+•Memasang alat monitoring
+
+(Prometheus, Grafana) untuk melacak
+
+performa model
+
+•Evaluasi berkelanjutan untuk
+
+memastikan model tetap relevan
+
+dengan data baru
+
+Pembaruan dan Retraining
+
+•Deployment tidak berakhir pada
+
+instalasi awal, model perlu diperbarui
+
+berdasarkan perubahan data atau
+
+kebutuhan bisnis
+
+--- Page 8 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Beberapa Tools yang bisa Digunakan
+
+•Docker adalah platform open-
+
+source yang memungkinkan
+
+Anda untuk mengemas,
+
+mendistribusikan, dan
+
+menjalankan aplikasi dalam
+
+kontainer.
+
+•Dengan menggunakan Docker,
+
+kita dapat mengemas model
+
+dan lingkungan analisis data
+
+sehingga dapat dengan mudah
+
+dideploy ke berbagai platform
+
+Docker
+
+•Flask adalah framework web
+
+Python yang ringan dan mudah
+
+digunakan yang sering digunakan
+
+dalam data deployment untuk
+
+menyajikan model dan hasil
+
+analisis data secara online.
+
+•Dengan Flask, kita dapat dengan
+
+mudah membuat API yang
+
+memungkinkan aplikasi lain
+
+berinteraksi dengan model
+
+machine learning atau fungsi
+
+analisis data Anda.
+
+Flask
+
+•TensorFlow Serving adalah sistem
+
+open-source yang dikembangkan oleh
+
+tim TensorFlow yang bertujuan untuk
+
+menyajikan dan mendeploy model
+
+TensorFlow secara efisien di
+
+lingkungan produksi
+
+•TensorFlow Serving dirancang khusus
+
+untuk performa tinggi dalam
+
+menyajikan model yang
+
+menggunakan teknik server asinkron
+
+dan caching untuk meminimalkan
+
+latensi dan memaksimalkan
+
+throughput saat melayani permintaan
+
+prediksi model.
+
+TensorFlow Serving
+
+Streamlit adalah alat yang sangat
+
+berguna dalam data deployment,
+
+terutama jika kita ingin dengan
+
+cepat membuat aplikasi web
+
+interaktif untuk menyajikan hasil
+
+analisis data (visualisasi data) dan
+
+model analisis data secara
+
+langsung.
+
+Streamlit
+
+--- Page 9 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Framework Streamlit
+
+Sangat Cocok untuk:
+
+• Prototipe cepat
+
+• Aplikasi internal tim
+
+• Dashboard analitik dan
+
+visualisasi
+
+• Demo model machine
+
+learning
+
+Kurang cocok untuk:
+
+• Aplikasi produksi berskala
+
+besar
+
+• Aplikasi yang memerlukan
+
+kontrol penuh terhadap
+
+backend/frontend
+
+• Sistem dengan kebutuhan
+
+tinggi akan skalabilitas dan
+
+keamanan
+
+--- Page 10 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Format Model yang umum digunakan pada
+
+Python
+
+• .h5 atau .hdf5 → model Keras/TensorFlow
+
+• .pkl → model Scikit-Learn
+
+• .joblib → model Scikit-Learn
+
+Pada studi kasus ini, kita menggunakan model Keras (.h5).
+
+--- Page 11 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on Deployment Model dengan Streamlit
+
+Menyiapkan Model yang sudah dibangun atau dibuat
+
+Simpan Model ke file (.pkl, .joblib, .h5, dll)
+
+Download file model .h5 ke komputer lokal
+
+Bangun aplikasi front-end (missal dengan streamlit)
+
+Deploy Model menggunakan Streamlit
+
+--- Page 12 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 1) Menyiapkan Model yang sudah
+
+dibangun atau dibuat
+
+import pandas as pd
+
+import numpy as np
+
+from sklearn.model_selection import train_test_split
+
+from sklearn.neighbors import KNeighborsClassifier
+
+import joblib
+
+# 1. Load dataset
+
+try:
+
+df = pd.read_csv('data/iris.csv')
+
+except FileNotFoundError:
+
+print("Error: File 'data/iris.csv' tidak ditemukan!")
+
+exit()
+
+df.head(100)
+
+--- Page 13 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 1) Menyiapkan Model yang sudah
+
+dibangun atau dibuat
+
+# 2. Encode label
+
+df['label'] = df['label'].map({'setosa':1,
+
+'versicolor':2, 'virginica':3})
+
+# 3. Split X dan y
+
+X = df.iloc[:, :-1]
+
+y = df.iloc[:, -1]
+
+# 4. Train-test split
+
+X_train, X_test, y_train, y_test = train_test_split(
+
+X, y, test_size=0.2, random_state=0
+
+)
+
+# 4. Model KNN
+
+model = KNeighborsClassifier(n_neighbors=3)
+
+model.fit(X_train, y_train)
+
+print("Model KNN berhasil dilatih.")
+
+--- Page 14 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 2) Simpan Model dalam bentuk Pickle
+
+# 5. Simpan model
+
+filename = 'model_iris_knn.pkl'
+
+joblib.dump(model, filename)
+
+print(f"Model berhasil disimpan sebagai {filename}")
+
+Output:
+
+Model berhasil disimpan sebagai model_iris_knn.pkl
+
+Di direktori yang sama dengan proyek
+
+anda, maka akan terbuat file baru
+
+sesuai dengan format filename yang
+
+anda tuliskan
+
+--- Page 15 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 3) Bangun aplikasi front-end dengan
+
+streamlit
+
+import streamlit as st
+
+import numpy as np
+
+import joblib
+
+# Load model KNN
+
+model = joblib.load("model_iris_knn.pkl")
+
+st.title("Aplikasi Prediksi Iris - Model KNN")
+
+st.write("Masukkan nilai fitur untuk memprediksi jenis bunga Iris.")
+
+# Input form
+
+sepal_length = st.number_input("Sepal Length", 0.0, 10.0, 5.1)
+
+sepal_width = st.number_input("Sepal Width", 0.0, 10.0, 3.5)
+
+petal_length = st.number_input("Petal Length", 0.0, 10.0, 1.4)
+
+petal_width = st.number_input("Petal Width", 0.0, 10.0, 0.2)
+
+--- Page 16 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 3) Bangun aplikasi front-end dengan
+
+streamlit
+
+data = np.array([[sepal_length, sepal_width, petal_length, petal_width]])
+
+if st.button("Prediksi"):
+
+prediction = model.predict(data)[0]
+
+label_map = {1: "Setosa", 2: "Versicolor", 3: "Virginica"}
+
+result = label_map[prediction]
+
+st.success(f"Hasil Prediksi: {result}")
+
+--- Page 17 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Hands-on: 3) Deploy Model menggunakan Streamlit
+
+• Install streamlit dan dependencies di terminal:
+
+pip install streamlit joblib scikit-learn pandas
+
+• Jalankan Aplikasi Streamlit:
+
+streamlit run app.py
+
+• Aplikasi akan terbuka di browser:
+
+http://localhost:8501/
+
+Struktur Folder Proyek:
+
+/project
+
+│── app.py
+
+│── model_iris_dt.pkl
+
+│── iris.csv (opsional)
+
+└── requirements.txt (opsional)
+
+--- Page 18 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Output Program:
+
+--- Page 19 ---
+D4 TEKNOLOGI REKAYASA PERANGKAT LUNAK – POLITEKNIK NEGERI BANYUWANGI
+
+Latihan
+
+• Berdasarkan model yang telah anda buat pada final proyek, coba anda
+
+lakukan deployment dengan menggunakan streamlit!
+
+• Model dapat dikonversi dalam bentuk .pkl, .h5 atau .joblib, sesuai kebutuhan
+
+anda!
+
+• Lakukan eksplorasi dan improve contoh kode program yang ada!

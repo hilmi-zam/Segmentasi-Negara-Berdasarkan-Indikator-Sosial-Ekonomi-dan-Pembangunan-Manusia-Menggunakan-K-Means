@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+08_Deployment_Model/.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Catatan kerja & draf internal (tidak perlu di-upload ke repo)
+CATATAN_REVISI_DAN_TINDAK_LANJUT.md
+DRAFT_LAPORAN_AKHIR.md
+AUDIT_REPORT.md
+PROGRESS_TRACKER.md
+INSTRUKSI_AI_AGENT_PERSIAPAN_UJIAN_SPK.txt
+Panduan_Format_TA_Poliwangi_untuk_AI.md
+Panduan_TA_SPK_KTI_Ketimpangan_Pembangunan.md
+session-template-OTH.docx
+01_Proposal_Research/
+02_Literature/
+05_Paper_KTI/
+06_Presentasi/
+07_Excel_Dynamic/

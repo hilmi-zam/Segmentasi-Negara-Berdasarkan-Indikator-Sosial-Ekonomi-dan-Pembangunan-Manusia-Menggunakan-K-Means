@@ -1,0 +1,6 @@
+﻿indicator_code,indicator_name,unit,source,period,aggregation,role
+EG.ELC.ACCS.ZS,Access to electricity (% of population),percent of population,World Bank WDI,2019-2022,Arithmetic mean across available years,candidate feature
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",constant 2021 international dollars per person,World Bank WDI,2019-2022,Arithmetic mean across available years,candidate feature
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",percent of total labor force,World Bank WDI,2019-2022,Arithmetic mean across available years,candidate feature
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",years,World Bank WDI,2019-2022,Arithmetic mean across available years,candidate feature
+MYS,Mean years of schooling,years of schooling,UNDP Human Development Data Center,2019-2022,Arithmetic mean across available years,candidate feature

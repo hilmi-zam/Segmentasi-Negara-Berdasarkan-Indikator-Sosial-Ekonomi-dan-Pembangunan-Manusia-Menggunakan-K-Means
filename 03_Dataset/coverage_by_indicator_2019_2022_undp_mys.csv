@@ -1,0 +1,21 @@
+﻿indicator_code,indicator_label,year,countries_with_value,countries_expected,coverage_percent
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2019,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2020,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2021,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2022,215,217,99.08
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2019,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2020,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2021,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2022,199,217,91.71
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2019,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2020,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2021,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2022,186,217,85.71
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2019,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2020,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2021,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2022,217,217,100.0
+MYS,Mean years of schooling,2019,192,217,88.48
+MYS,Mean years of schooling,2020,192,217,88.48
+MYS,Mean years of schooling,2021,192,217,88.48
+MYS,Mean years of schooling,2022,193,217,88.94

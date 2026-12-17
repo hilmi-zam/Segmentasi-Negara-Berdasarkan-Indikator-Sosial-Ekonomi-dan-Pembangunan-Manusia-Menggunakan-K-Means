@@ -1,0 +1,36 @@
+indicator_code,indicator_label,year,countries_with_value,countries_expected,coverage_percent
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2019,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2020,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2021,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2022,199,217,91.71
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2023,197,217,90.78
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2019,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2020,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2021,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2022,217,217,100.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2023,217,217,100.0
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2019,141,217,64.98
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2020,145,217,66.82
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2021,148,217,68.2
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2022,140,217,64.52
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2023,147,217,67.74
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2019,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2020,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2021,187,217,86.18
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2022,186,217,85.71
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",2023,184,217,84.79
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2019,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2020,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2021,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2022,215,217,99.08
+EG.ELC.ACCS.ZS,Access to electricity (% of population),2023,215,217,99.08
+SI.POV.GINI,Gini index,2019,78,217,35.94
+SI.POV.GINI,Gini index,2020,70,217,32.26
+SI.POV.GINI,Gini index,2021,81,217,37.33
+SI.POV.GINI,Gini index,2022,73,217,33.64
+SI.POV.GINI,Gini index,2023,60,217,27.65
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",2019,78,217,35.94
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",2020,70,217,32.26
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",2021,81,217,37.33
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",2022,73,217,33.64
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",2023,60,217,27.65

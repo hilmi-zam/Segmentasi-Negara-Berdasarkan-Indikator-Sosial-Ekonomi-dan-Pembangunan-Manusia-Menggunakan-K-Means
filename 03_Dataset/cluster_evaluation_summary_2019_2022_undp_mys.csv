@@ -1,0 +1,2 @@
+selected_k,silhouette,adjusted_rand_income,normalized_mutual_information_income,majority_purity_income,mean_stability_ari_10_seeds
+4,0.3573959628394534,0.4689316905236456,0.5126469014916568,0.6763005780346821,0.8661805974772874

@@ -1,0 +1,8 @@
+indicator_code,indicator_label,min_countries,max_countries,mean_countries,mean_coverage_percent
+EG.ELC.ACCS.ZS,Access to electricity (% of population),215,215,215.0,99.08
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",197,199,198.6,91.52
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",140,148,144.2,66.45
+SI.POV.DDAY,"Poverty headcount ratio at $2.15/day (2017 PPP, % population)",60,81,72.4,33.36
+SI.POV.GINI,Gini index,60,81,72.4,33.36
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force)",184,187,186.2,85.81
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",217,217,217.0,100.0

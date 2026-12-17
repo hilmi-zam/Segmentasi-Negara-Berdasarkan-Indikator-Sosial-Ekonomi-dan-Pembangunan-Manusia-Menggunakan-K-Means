@@ -1,0 +1,51 @@
+{
+  "model_file": "kmeans_country_model.joblib",
+  "algorithm": "K-Means Clustering",
+  "features": [
+    "NY.GDP.PCAP.PP.KD",
+    "SP.DYN.LE00.IN",
+    "MYS",
+    "SL.UEM.TOTL.ZS",
+    "EG.ELC.ACCS.ZS"
+  ],
+  "feature_labels": {
+    "NY.GDP.PCAP.PP.KD": "GDP per kapita (PPP, US$ konstan 2021)",
+    "SP.DYN.LE00.IN": "Angka harapan hidup saat lahir (tahun)",
+    "MYS": "Rata-rata lama sekolah (tahun)",
+    "SL.UEM.TOTL.ZS": "Tingkat pengangguran (%)",
+    "EG.ELC.ACCS.ZS": "Akses listrik (%)"
+  },
+  "cluster_names": {
+    "3": "Pembangunan rendah",
+    "2": "Pembangunan tinggi",
+    "1": "Pembangunan menengah - pengangguran lebih rendah",
+    "0": "Pembangunan menengah - pengangguran lebih tinggi"
+  },
+  "cluster_sizes": {
+    "0": 20,
+    "1": 57,
+    "2": 58,
+    "3": 38
+  },
+  "training": {
+    "n_countries": 173,
+    "k": 4,
+    "random_state": 42,
+    "n_init": 20,
+    "silhouette": 0.3573959628394534,
+    "adjusted_rand_income": 0.4689316905236456,
+    "nmi_income": 0.5126469014916568,
+    "majority_purity_income": 0.6763005780346821,
+    "pca_explained_variance": [
+      0.6670524945046084,
+      0.20270475063551904
+    ],
+    "data_period": "2019-2022",
+    "trained_on": "2026-12-17"
+  },
+  "library_versions": {
+    "implementation": "native Python + NumPy",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5"
+  }
+}

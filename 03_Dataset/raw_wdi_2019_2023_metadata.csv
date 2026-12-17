@@ -1,0 +1,7 @@
+key,value,basis_or_note
+file,raw_wdi_2019_2023.csv,Snapshot data mentah WDI
+snapshot_date,2026-11-18,"Tanggal unduhan awal sebagaimana dicatat pada output Notebook 01"
+file_modified_local,2026-11-18 15:51:19,"Timestamp filesystem; bukan bukti waktu unduh yang presisi"
+source,World Bank World Development Indicators,Nilai indikator WDI periode 2019-2023
+sha256,1C6AEC325BDC5647156966821C598DD2C420C5A8E5D0118578661C75BB9AE446,"Checksum untuk memverifikasi file snapshot"
+download_time,not_recorded,Waktu unduh selain tanggal tidak tercatat
